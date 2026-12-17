@@ -572,6 +572,10 @@ ul {
   transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s var(--ease);
 }
 
+.chip:not(:has(img)) {
+  padding-left: 14px;
+}
+
 .chip img {
   width: 22px;
   height: 22px;
