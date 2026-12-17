@@ -185,7 +185,8 @@ ul {
 }
 
 /* Home page: the surname row, shown one letter at a time by home.js */
-.title--interactive {
+.title--interactive,
+.title--hidden {
   touch-action: none;
 }
 
@@ -199,7 +200,7 @@ ul {
 .title--hidden span {
   opacity: 0;
   animation: none;
-  transition: opacity 0.4s;
+  transition: color 0.3s, text-shadow 0.3s, transform 0.3s var(--ease), opacity 0.4s;
 }
 
 .title--hidden span.is-shown {
@@ -214,6 +215,27 @@ ul {
 
 .title--hidden.is-complete span {
   color: darkslateblue;
+}
+
+/* After the wipe, the clip-path goes away, so that a lifted letter is not cut */
+.title--hidden.is-settled {
+  animation: none;
+}
+
+.title--hidden span.is-shown.is-active {
+  color: var(--accent);
+  text-shadow: 0 0 10px var(--accent);
+  transform: translateY(-10px);
+  font-weight: 700;
+}
+
+@media (hover: hover) {
+  .title--hidden span.is-shown:hover {
+    color: var(--accent);
+    text-shadow: 0 0 10px var(--accent);
+    transform: translateY(-10px);
+    font-weight: 700;
+  }
 }
 
 /* ---------- Navigation ---------- */

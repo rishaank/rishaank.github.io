@@ -42,9 +42,24 @@ document.addEventListener("DOMContentLoaded", () => {
     reveal(index);
   };
 
+  // The surname letters get the same touch highlight, without a reveal.
+  const onSurnamePointer = (event) => {
+    if (event.pointerType === "mouse") return;
+    const el = document.elementFromPoint(event.clientX, event.clientY);
+    setActive(hidden.includes(el) ? el : null);
+  };
+
   title.addEventListener("pointerdown", onPointer);
   title.addEventListener("pointermove", onPointer);
-  ["pointerup", "pointercancel", "pointerleave"].forEach((type) =>
-    title.addEventListener(type, () => setActive(null)),
+  surname.addEventListener("pointerdown", onSurnamePointer);
+  surname.addEventListener("pointermove", onSurnamePointer);
+  [title, surname].forEach((row) =>
+    ["pointerup", "pointercancel", "pointerleave"].forEach((type) =>
+      row.addEventListener(type, () => setActive(null)),
+    ),
   );
+
+  surname.addEventListener("animationend", (event) => {
+    if (event.target === surname) surname.classList.add("is-settled");
+  });
 });
