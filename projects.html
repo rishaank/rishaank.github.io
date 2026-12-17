@@ -3,238 +3,163 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="keywords" content="Portfolio, Technology, Tech, Coding">
-  <meta name="description" content="Rishaan's Portfolio">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Projects by Rishaan Kotian: hackathon entries, web platforms and a macOS app.">
+  <meta name="theme-color" content="#1a0b3a">
+  <meta property="og:title" content="Rishaan | Projects">
+  <meta property="og:description" content="Projects by Rishaan Kotian: hackathon entries, web platforms and a macOS app.">
+  <meta property="og:type" content="website">
   <title>Rishaan | Projects</title>
-  <link rel="stylesheet" type="text/css" href="projects.css">
+
+  <link rel="preload" href="fonts/GeneralSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
   <link rel="manifest" href="images/site.webmanifest">
-  <link rel="mask-icon" href="images/safari-pinned-tab.svg" color="#5bbad5">
+  <link rel="mask-icon" href="images/safari-pinned-tab.svg" color="#5e43f3">
   <link rel="shortcut icon" href="images/favicon.ico">
-  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-TileColor" content="#5e43f3">
   <meta name="msapplication-config" content="images/browserconfig.xml">
-  <meta name="theme-color" content="#ffffff">
 </head>
 
 <body>
-  <div class="blurBox">
-    <div class="horizontalLayout" style="flex-direction: row;">
-      <div class="mainTitle">P</div>
-      <div class="mainTitle">R</div>
-      <div class="mainTitle">O</div>
-      <div class="mainTitle">J</div>
-      <div class="mainTitle">E</div>
-      <div class="mainTitle">C</div>
-      <div class="mainTitle">T</div>
-      <div class="mainTitle">S</div>
-    </div>
-    <div class="blankBullet" style="margin: 15px;">ordered oldest to newest | insignificant content hidden</div>
-    <div class="horizontalLayout" style="flex-direction: row;">
-      <a class="bullet" href="index.html">home</a>
-      <div class="blankBullet">•</div>
-      <a class="bullet" href="about.html">about</a>
-    </div>
+  <main class="page">
+    <header class="masthead">
+      <h1 class="title title--long" aria-label="Projects">
+        <span style="--i: 0" data-l="P">P</span>
+        <span style="--i: 1" data-l="R">R</span>
+        <span style="--i: 2" data-l="O">O</span>
+        <span style="--i: 3" data-l="J">J</span>
+        <span style="--i: 4" data-l="E">E</span>
+        <span style="--i: 5" data-l="C">C</span>
+        <span style="--i: 6" data-l="T">T</span>
+        <span style="--i: 7" data-l="S">S</span>
+      </h1>
+      <p class="subtitle">ordered oldest to newest | insignificant content hidden</p>
+      <nav class="nav" aria-label="Pages">
+        <ul>
+          <li><a href="index.html">home</a></li>
+          <li><a href="about.html">about</a></li>
+        </ul>
+      </nav>
+    </header>
 
-    <div class="horizontalLayout projectContainer">
-      <!-- fuseLearn -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="images/fuseLearn.png">
-        <div class="projectTitle">fuseLearn</div>
-        <div class="projectDetail">learning hub full of tools</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG" src="images/link.png"
-            onclick="window.open('https://foresthacks.devpost.com', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="window.open('hackathons/fuseLearn/home/fuseLearn.html', '_blank')">
+    <ul class="projects">
+      <li class="card project">
+        <img class="project-icon" src="images/fuseLearn.png" alt="" width="112" height="112">
+        <h2>fuseLearn</h2>
+        <p>learning hub full of tools</p>
+        <div class="actions">
+          <a class="btn" href="https://foresthacks.devpost.com" target="_blank" rel="noopener" aria-label="fuseLearn: hackathon page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.002 1.61L0 12.004 6.002 22.39h11.996L24 12.004 17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31 0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861.009-2.569-1.096-3.853-3.767-3.853Z" /></svg>Devpost</a>
+          <a class="btn btn--primary" href="hackathons/fuseLearn/home/fuseLearn.html" target="_blank" rel="noopener" aria-label="Open fuseLearn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>Open</a>
         </div>
-        <div class="postDetail">hackathon</div>
-      </div>
+        <ul class="tags">
+          <li>hackathon</li>
+        </ul>
+      </li>
 
-      <!-- Math Bites -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="hackathons/MathBites/images/MathBitesTransparent.png">
-        <div class="projectTitle">Math Bites</div>
-        <div class="projectDetail">engaging cooking game that teaches math</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG" src="images/link.png"
-            onclick="window.open('https://devpost.com/software/mathbites', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="window.open('hackathons/MathBites/welcome/index.html', '_blank')">
+      <li class="card project">
+        <img class="project-icon" src="hackathons/MathBites/images/MathBitesTransparent.png" alt="" width="112" height="112">
+        <h2>Math Bites</h2>
+        <p>engaging cooking game that teaches math</p>
+        <div class="actions">
+          <a class="btn" href="https://devpost.com/software/mathbites" target="_blank" rel="noopener" aria-label="Math Bites on Devpost"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.002 1.61L0 12.004 6.002 22.39h11.996L24 12.004 17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31 0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861.009-2.569-1.096-3.853-3.767-3.853Z" /></svg>Devpost</a>
+          <a class="btn btn--primary" href="hackathons/MathBites/welcome/index.html" target="_blank" rel="noopener" aria-label="Play Math Bites"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>Play</a>
         </div>
-        <div class="postDetail">hackathon</div>
-        <div class="postDetail" style="color: yellow;">granted innovation award</div>
-      </div>
+        <ul class="tags">
+          <li>hackathon</li>
+          <li class="tag--award">granted innovation award</li>
+        </ul>
+      </li>
 
-      <!-- SpectraSurf -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" style="overflow: hidden; object-fit: cover; border-radius: 100px;"
-          src="hackathons/SpectraSurf/SpectraSurfFavicon.jpeg">
-        <div class="projectTitle">SpectraSurf</div>
-        <div class="projectDetail">a prototype for a platform to browse live, reputed, news headlines with bias
-          detection built in
+      <li class="card project">
+        <img class="project-icon project-icon--round" src="hackathons/SpectraSurf/SpectraSurfFavicon.jpeg" alt="" width="112" height="112">
+        <h2>SpectraSurf</h2>
+        <p>a prototype for a platform to browse live, reputed, news headlines with bias detection built in</p>
+        <div class="actions">
+          <a class="btn" href="https://valleyhacks2026.devpost.com" target="_blank" rel="noopener" aria-label="SpectraSurf: hackathon page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.002 1.61L0 12.004 6.002 22.39h11.996L24 12.004 17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31 0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861.009-2.569-1.096-3.853-3.767-3.853Z" /></svg>Devpost</a>
         </div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG" src="images/link.png"
-            onclick="window.open('https://valleyhacks2026.devpost.com', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="alert('This project has been temporarily removed, as it no longer functions reliably')">
+        <ul class="tags">
+          <li>hackathon</li>
+          <li class="tag--award">2nd Place Winner (of 60)</li>
+          <li class="tag--mobile">mobile compatible</li>
+          <li class="tag--off" title="Temporarily removed, because it no longer functions reliably">demo offline</li>
+        </ul>
+      </li>
+
+      <li class="card project">
+        <img class="project-icon" src="images/rSpace.png" alt="" width="112" height="112">
+        <h2>rSpace</h2>
+        <p>a guide to San José's public places, scored on what each person cares about</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/rishaank/rSpace" target="_blank" rel="noopener" aria-label="rSpace on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>GitHub</a>
         </div>
-        <div class="postDetail">hackathon</div>
-        <div class="postDetail" style="color: cornflowerblue;">mobile compatible</div>
-        <div class="postDetail" style="color: yellow;">2nd Place Winner (of 60)</div>
-      </div>
+        <ul class="tags">
+          <li>Janyaa Social Innovation Challenge</li>
+          <li class="tag--mobile">mobile compatible</li>
+          <li class="tag--off" title="rSpace is offline for now, but the code is on GitHub">demo offline</li>
+        </ul>
+      </li>
 
-      <!-- rSpace -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="images/rSpace.png">
-        <div class="projectTitle">rSpace</div>
-        <div class="projectDetail">a guide to San José's public places, scored on what each person cares about</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG github" src="images/github-icon.png"
-            onclick="window.open('https://github.com/rishaank/rSpace', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="alert('rSpace is offline for now, but the code is on GitHub')">
+      <li class="card project">
+        <img class="project-icon" src="images/janyaaHub.png" alt="" width="112" height="112">
+        <h2>Janyaa Hub</h2>
+        <p>web platform that runs Janyaa BCP's club operations</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/rishaank/Janyaa-BCP-Hub" target="_blank" rel="noopener" aria-label="Janyaa Hub on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>GitHub</a>
+          <a class="btn btn--primary" href="https://janyaa-bcp-hub.vercel.app" target="_blank" rel="noopener" aria-label="Open Janyaa Hub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>Open</a>
         </div>
-        <div class="postDetail">Janyaa Social Innovation Challenge</div>
-        <div class="postDetail" style="color: cornflowerblue;">mobile compatible</div>
-      </div>
+        <ul class="tags">
+          <li>club project</li>
+        </ul>
+      </li>
 
-      <!-- Janyaa Hub -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="images/janyaaHub.png">
-        <div class="projectTitle">Janyaa Hub</div>
-        <div class="projectDetail">web platform that runs Janyaa BCP's club operations</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG github" src="images/github-icon.png"
-            onclick="window.open('https://github.com/rishaank/Janyaa-BCP-Hub', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="window.open('https://janyaa-bcp-hub.vercel.app', '_blank')">
+      <li class="card project">
+        <img class="project-icon" src="images/drill.png" alt="" width="112" height="112">
+        <h2>Drill</h2>
+        <p>flashcard app for Mac with a learn mode and optional AI grading</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/rishaank/drill" target="_blank" rel="noopener" aria-label="Drill on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>GitHub</a>
         </div>
-        <div class="postDetail">club project</div>
-      </div>
+        <ul class="tags">
+          <li>macOS app</li>
+        </ul>
+      </li>
 
-      <!-- Drill -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="images/drill.png">
-        <div class="projectTitle">Drill</div>
-        <div class="projectDetail">flashcard app for Mac with a learn mode and optional AI grading</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG github" src="images/github-icon.png"
-            onclick="window.open('https://github.com/rishaank/drill', '_blank')">
+      <li class="card project">
+        <img class="project-icon" src="images/grove.png" alt="" width="112" height="112">
+        <h2>Grove</h2>
+        <p>philosophy reading site with plain-English notes, reading paths and a map of ideas</p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/rishaank/grove" target="_blank" rel="noopener" aria-label="Grove on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>GitHub</a>
+          <a class="btn btn--primary" href="https://readgrove.vercel.app" target="_blank" rel="noopener" aria-label="Open Grove"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg>Open</a>
         </div>
-        <div class="postDetail">macOS app</div>
-      </div>
+        <ul class="tags">
+          <li>personal project</li>
+        </ul>
+      </li>
 
-      <!-- Grove -->
-      <div class="verticalLayout projectLayout">
-        <img class="projectIMG" src="images/grove.png">
-        <div class="projectTitle">Grove</div>
-        <div class="projectDetail">philosophy reading site with plain-English notes, reading paths and a map of ideas</div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG github" src="images/github-icon.png"
-            onclick="window.open('https://github.com/rishaank/grove', '_blank')">
-          <img class="buttonIMG" src="images/play.png"
-            onclick="window.open('https://readgrove.vercel.app', '_blank')">
+      <li class="card project project--more">
+        <div class="project-icon project-icon--glyph"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg></div>
+        <h2>more</h2>
+        <p>misc. projects</p>
+        <p>Replit content has unfortunately been taken down due to inactivity.</p>
+        <div class="actions">
+          <a class="btn" href="https://replit.com/@RishaanKotian/" target="_blank" rel="noopener" aria-label="Replit: RishaanKotian"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 1.5A1.5 1.5 0 0 1 3.5 0h7A1.5 1.5 0 0 1 12 1.5V8H3.5A1.5 1.5 0 0 1 2 6.5ZM12 8h8.5A1.5 1.5 0 0 1 22 9.5v5a1.5 1.5 0 0 1-1.5 1.5H12ZM2 17.5A1.5 1.5 0 0 1 3.5 16H12v6.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 2 22.5Z" /></svg>@RishaanKotian</a>
+          <a class="btn" href="https://replit.com/@JamesGouw/" target="_blank" rel="noopener" aria-label="Replit: JamesGouw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 1.5A1.5 1.5 0 0 1 3.5 0h7A1.5 1.5 0 0 1 12 1.5V8H3.5A1.5 1.5 0 0 1 2 6.5ZM12 8h8.5A1.5 1.5 0 0 1 22 9.5v5a1.5 1.5 0 0 1-1.5 1.5H12ZM2 17.5A1.5 1.5 0 0 1 3.5 16H12v6.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 2 22.5Z" /></svg>@JamesGouw</a>
+          <a class="btn" href="https://github.com/rishaank" target="_blank" rel="noopener" aria-label="GitHub: rishaank"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>@rishaank</a>
         </div>
-        <div class="postDetail">personal project</div>
-      </div>
+      </li>
+    </ul>
 
-      <!-- misc -->
-      <div class="verticalLayout projectLayout" style="background-color: rgba(255, 255, 255, 0.07);">
-        <img class="projectIMG" src="images/more.png">
-        <div class="projectTitle">more</div>
-        <div class="projectDetail">misc. projects</div>
-        <div class="projectDetail">Replit content has unfortunately been taken down due to inactivity.
-        </div>
-        <div class="horizontalLayout" style="flex-direction: row;">
-          <img class="buttonIMG replit" src="images/replit.png"
-            onclick="window.open('https://replit.com/@RishaanKotian/', '_blank')">
-          <img class="buttonIMG replit" src="images/replit.png"
-            onclick="window.open('https://replit.com/@JamesGouw/', '_blank')">
-          <img class="buttonIMG github" src="images/github-icon.png"
-            onclick="window.open('https://github.com/rishaank', '_blank')">
-        </div>
-      </div>
-
-      <!-- cut the steak -->
-      <!-- <div class="verticalLayout projectLayout">
-              <img class="projectIMG" src="images/steak.png">
-              <div class="projectTitle">cut the steak</div>
-              <div class="projectDetail">cooking game</div>
-              <div class="horizontalLayout" style="flex-direction: row;">
-                <img class="buttonIMG replit" src="images/replit.png"
-                  onclick="window.open('https://replit.com/@JamesGouw/Lets-Cut-the-Steak', '_blank')">
-                <img class="buttonIMG" src="images/play.png" onclick="window.open('Replit/Steak/index.html', '_blank')">
-              </div>
-              <div class="postDetail">middle school group project</div>
-              <div class="postDetail" style="color: red;">old</div>
-            </div> -->
-
-      <!-- clickity calculator -->
-      <!-- <div class="verticalLayout projectLayout">
-              <img class="projectIMG" src="images/calculator.png">
-              <div class="projectTitle" style="font-size: calc(1vh + 1vw);">clickity calculator</div>
-              <div class="projectDetail">a basic calculator</div>
-              <button class="replit" onclick="location.href='https://replit.com/@JamesGouw/Clickity-Calculator'">
-                <img class="buttonIMG" src="images/replit.png">Replit
-              </button>
-              <button class="basic" onclick="location.href='Replit/Calculator/index.html'">
-                <img class="buttonIMG" src="images/play.png">run
-              </button>
-              <div class="postDetail">school group project • implemented better in fuseLearn</div>
-              <div class="postDetail"></div>
-            </div> -->
-
-      <!-- jeopardy -->
-      <!-- <div class="verticalLayout projectLayout" style="animation: riseLoad 2s ease 0s 1 normal backwards;">
-              <img class="projectIMG" src="images/money.png">
-              <div class="projectTitle">jeopardy</div>
-              <div class="projectDetail">jeopardy game</div>
-              <button class="replit" onclick="location.href='https://replit.com/@JamesGouw/Jeopardy?v=1'">
-                <img class="buttonIMG" src="images/replit.png">Replit
-              </button>
-              <button class="basic" onclick="location.href='Replit/Jeopardy/index.html'">
-                <img class="buttonIMG" src="images/play.png">run
-              </button>
-              <div class="postDetail">school group project</div>
-            </div> -->
-      <!-- Tesla website -->
-      <!-- <div class="verticalLayout projectLayout" style="animation: riseLoad 4s ease 0s 1 normal backwards;">
-              <img class="projectIMG" src="images/car.png">
-              <div class="projectTitle">Tesla website</div>
-              <div class="projectDetail">Tesla website copy</div>
-              <button class="replit" onclick="location.href='https://replit.com/@JamesGouw/Tesla-Website?v=1'">
-                <img class="buttonIMG" src="images/replit.png">Replit
-              </button>
-              <button class="basic" onclick="location.href='Replit/Tesla/index.html'">
-                <img class="buttonIMG" src="images/play.png">run
-              </button>
-              <div class="postDetail">school group project</div>
-            </div> -->
-
-      <!-- to-do -->
-      <!-- <div class="verticalLayout projectLayout" style="animation: riseLoad 5s ease 0s 1 normal backwards;">
-              <img class="projectIMG" src="images/tasks.png">
-              <div class="projectTitle">to-do</div>
-              <div class="projectDetail">to-do task website</div>
-              <button class="replit" onclick="location.href='https://replit.com/@JamesGouw/Tesla-Website?v=1'">
-                <img class="buttonIMG" src="images/replit.png">Replit
-              </button>
-              <button class="basic" onclick="location.href='Replit/Tesla/index.html'">
-                <img class="buttonIMG" src="images/play.png">run
-              </button>
-              <div class="postDetail">school group project • implemented better in fuseLearn</div>
-            </div> -->
-    </div>
-
-    <div class="footer">
-      Icons from <a href="https://icons8.com/" target="_blank">Icons8</a>
-    </div>
-  </div>
+    <footer class="footer">
+      Icons from <a href="https://icons8.com/" target="_blank" rel="noopener">Icons8</a>, <a
+        href="https://lucide.dev/" target="_blank" rel="noopener">Lucide</a> + <a href="https://simpleicons.org/"
+        target="_blank" rel="noopener">Simple Icons</a>
+    </footer>
+  </main>
 </body>
 
 </html>
