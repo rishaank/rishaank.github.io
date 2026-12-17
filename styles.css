@@ -3,9 +3,9 @@
 :root {
   --accent: #5e43f3;
   --ink: #fff;
-  --ink-soft: rgba(255, 255, 255, 0.78);
-  --ink-faint: rgba(255, 255, 255, 0.55);
-  --card: rgba(255, 255, 255, 0.045);
+  --ink-soft: rgba(255, 255, 255, 0.82);
+  --ink-faint: rgba(255, 255, 255, 0.66);
+  --card: rgba(16, 8, 38, 0.34);
   --card-line: rgba(255, 255, 255, 0.09);
   --gold: #ffe066;
   --blue: #9db8ff;
@@ -103,6 +103,15 @@ ul {
 
 ul {
   list-style: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* ---------- Layout ---------- */
@@ -322,11 +331,11 @@ ul {
   align-items: center;
   padding: 40px 20px 28px;
   text-align: center;
-  transition: background-color 0.3s, transform 0.3s var(--ease);
+  transition: background-color 0.3s, border-color 0.3s;
 }
 
 .project--more {
-  background: rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .project-icon {
@@ -347,6 +356,11 @@ ul {
 .project-icon--glyph svg {
   width: 56px;
   height: 56px;
+}
+
+/* For a 100 px source image: show it at its own size, not enlarged */
+.project-icon--small {
+  padding: 6px;
 }
 
 .project-icon--round {
@@ -455,7 +469,8 @@ ul {
 
 @media (hover: hover) {
   .project:hover {
-    background: rgba(255, 255, 255, 0.075);
+    background: rgba(16, 8, 38, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
   }
 
   .project--more:hover {
@@ -492,8 +507,10 @@ ul {
 }
 
 .avatar {
-  width: clamp(96px, 14vw, 150px);
+  width: clamp(96px, 12vw, 128px);
   height: auto;
+  border-radius: 28%;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
   transition: transform 0.3s var(--ease);
 }
 
